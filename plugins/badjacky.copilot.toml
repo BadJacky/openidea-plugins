@@ -4,3 +4,8 @@ repository = "https://github.com/BadJacky/openidea-copilot"
 version = "0.1.1"
 package = "https://github.com/BadJacky/openidea-copilot/releases/download/v0.1.1/badjacky.copilot-0.1.1.oiplugin"
 sha256 = "8d72720bfed815401b09fc1f7989691078da37f66cb20213fb09877ea76ee413"
+
+[[versions]]
+version = "0.2.0"
+package = "https://github.com/BadJacky/openidea-copilot/releases/download/v0.2.0/badjacky.copilot-0.2.0.oiplugin"
+sha256 = "241bd7a1b6a39cbdf1e491c17ad157225d816f332b5e365248af0836ece3714a"
